@@ -1,0 +1,16 @@
+
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #475569;
+  padding: 15px;
+
+  font-size: 14px;
+  background-color: black;
+  
+}
+
+.footer-bottom p{
+  color: white;
+  font-weight: 600;
+}

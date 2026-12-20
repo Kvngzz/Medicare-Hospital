@@ -1,0 +1,624 @@
+/* Palette follows the signup page: navy #123B5D, green #16845B, mist #EAF3F8 */
+
+.dash,
+.dash * {
+  box-sizing: border-box;
+}
+
+.dash {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #EAF3F8;
+  font-family: Arial, sans-serif;
+  color: #304D62;
+}
+
+.dash-status {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  background: #EAF3F8;
+  color: #123B5D;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- SIDEBAR ---------- */
+
+.dash-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 18px;
+  background: #123B5D;
+  color: #FFFFFF;
+}
+
+.dash-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dash-brand img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #FFFFFF;
+}
+
+.dash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-nav-item {
+  padding: 12px 14px;
+  border: none;
+  border-left: 3px solid transparent;
+  border-radius: 0 7px 7px 0;
+  background: transparent;
+  color: #C5D6E3;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dash-nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+}
+
+.dash-nav-item.active {
+  background: rgba(255, 255, 255, 0.12);
+  border-left-color: #3FC896;
+  color: #FFFFFF;
+}
+
+.dash-signout {
+  margin-top: auto;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 7px;
+  background: transparent;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dash-signout:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dash button:focus-visible,
+.dash input:focus-visible,
+.dash select:focus-visible {
+  outline: 3px solid rgba(22, 132, 91, 0.45);
+  outline-offset: 2px;
+}
+
+/* ---------- MAIN ---------- */
+
+.dash-main {
+  padding: 40px 44px 60px;
+  min-width: 0;
+}
+
+.dash-header {
+  margin-bottom: 28px;
+}
+
+.dash-header h1 {
+  margin: 0 0 6px;
+  color: #123B5D;
+  font-size: 28px;
+}
+
+.dash-header p {
+  margin: 0;
+  color: #788895;
+  font-size: 14px;
+}
+
+/* ---------- OVERVIEW LAYOUT ---------- */
+
+.overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.overview .patient-card,
+.overview .stat-row {
+  grid-column: 1 / -1;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ---------- PATIENT CARD (the one standout element) ---------- */
+
+.patient-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "id name"
+    "facts facts";
+  gap: 20px 32px;
+  align-items: end;
+  padding: 28px 32px;
+  border-radius: 14px;
+  background: #123B5D;
+  color: #FFFFFF;
+  box-shadow: 0 8px 35px rgba(18, 59, 93, 0.18);
+}
+
+.patient-card > div:first-child {
+  grid-area: id;
+}
+
+.patient-card-label {
+  margin: 0 0 4px;
+  color: #9FBDD2;
+  font-size: 12px;
+}
+
+.patient-card-id {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.patient-card-name {
+  grid-area: name;
+  justify-self: end;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.patient-card-facts {
+  grid-area: facts;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.patient-card-facts dt {
+  color: #9FBDD2;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.patient-card-facts dd {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* ---------- STATS ---------- */
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 24px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 8px 35px rgba(18, 59, 93, 0.06);
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.stat:hover {
+  border-color: #16845B;
+}
+
+.stat strong {
+  color: #16845B;
+  font-size: 30px;
+}
+
+.stat span {
+  color: #536B7D;
+  font-size: 13px;
+}
+
+/* ---------- CARDS ---------- */
+
+.card {
+  min-width: 0;
+  padding: 26px 28px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 8px 35px rgba(18, 59, 93, 0.06);
+}
+
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.card-title h2 {
+  margin: 0;
+  color: #123B5D;
+  font-size: 18px;
+}
+
+.card-title .muted {
+  margin: 4px 0 0;
+}
+
+.strong {
+  margin: 0 0 4px;
+  color: #123B5D;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.muted {
+  margin: 0 0 4px;
+  color: #788895;
+  font-size: 13px;
+}
+
+.empty {
+  margin: 0;
+  padding: 18px;
+  border: 1px dashed #D5E0E7;
+  border-radius: 8px;
+  color: #788895;
+  font-size: 14px;
+  text-align: center;
+}
+
+.note {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid #16845B;
+  background: #F3F9F6;
+  border-radius: 0 7px 7px 0;
+  font-size: 13px;
+}
+
+.link-btn {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #16845B;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+/* next appointment */
+
+.next-appointment {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.date-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  border-radius: 9px;
+  background: #EAF3F8;
+  color: #123B5D;
+  min-width: 112px;
+}
+
+.date-block strong {
+  font-size: 15px;
+}
+
+.date-block span {
+  font-size: 12px;
+}
+
+.med-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* label / value pairs */
+
+.detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+
+.detail-list dt {
+  margin-bottom: 3px;
+  color: #788895;
+  font-size: 12px;
+}
+
+.detail-list dd {
+  margin: 0;
+  color: #123B5D;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- TABLES ---------- */
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data-table th {
+  padding: 10px 12px;
+  border-bottom: 2px solid #E3EBF0;
+  color: #536B7D;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #EAF0F4;
+  color: #123B5D;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #E3EBF0;
+  color: #304D62;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-scheduled,
+.badge-doctor {
+  background: #DDF0E8;
+  color: #0F6B49;
+}
+
+.badge-completed,
+.badge-you {
+  background: #E3EBF0;
+  color: #304D62;
+}
+
+.badge-cancelled {
+  background: #FBE4E2;
+  color: #B3261E;
+}
+
+/* ---------- UPLOAD FORM ---------- */
+
+.upload-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.field-wide,
+.upload-actions {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  color: #304D62;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #D8E2E9;
+  border-radius: 7px;
+  background: #FAFCFD;
+  color: #123B5D;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #16845B;
+  background: #FFFFFF;
+}
+
+.upload-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+}
+
+.form-message {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-message.success {
+  color: #0F6B49;
+}
+
+.form-message.error {
+  color: #B3261E;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  border: 1px solid #123B5D;
+  border-radius: 7px;
+  background: #123B5D;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #1B527C;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- TABLET / MOBILE ---------- */
+
+@media (max-width: 900px) {
+  .dash {
+    grid-template-columns: 1fr;
+  }
+
+  .dash-sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .dash-brand {
+    margin-bottom: 0;
+    font-size: 17px;
+  }
+
+  .dash-nav {
+    order: 3;
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .dash-nav-item {
+    border-left: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 7px 7px 0 0;
+    white-space: nowrap;
+  }
+
+  .dash-nav-item.active {
+    border-bottom-color: #3FC896;
+  }
+
+  .dash-signout {
+    margin: 0 0 0 auto;
+    padding: 8px 14px;
+  }
+
+  .dash-main {
+    padding: 26px 16px 50px;
+  }
+}
+
+@media (max-width: 700px) {
+  .overview,
+  .upload-form {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .patient-card {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "id"
+      "name"
+      "facts";
+    padding: 22px 20px;
+  }
+
+  .patient-card-name {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .patient-card-id {
+    font-size: 28px;
+  }
+
+  .patient-card-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .next-appointment {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card {
+    padding: 22px 18px;
+  }
+}

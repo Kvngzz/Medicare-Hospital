@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+.SignUp-container {
+    min-height: 100vh;
+    background: #EAF3F8;
+    padding: 100px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: Arial, sans-serif;
+}
+
+.Signup-card {
+    color: #123B5D;
+    width: 100%;
+    max-width: 550px;
+    background: #FFFFFF;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(18, 59, 93, 0.08);
+    
+}
+
+.login-form{
+    margin-top: 30px;
+    display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.Signup-heading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Signup-heading a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #123B5D;
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #D8E2E9;
+  border-radius: 7px;
+  outline: none;
+  background: #FAFCFD;
+  color: #123B5D;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+
+
+}
+
+.login-form label{
+     color: #304D62;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+.preference {
+    display: flex;
+    justify-content: space-between;
+}
+
+.preference a {
+    text-decoration: none;
+    color: #123B5D;
+
+}
+
+.login-btn {
+    width: 100%;
+    height: 45px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: #123B5D;
+    color: #EAF3F8;
+    font-weight: 600;
+
+}

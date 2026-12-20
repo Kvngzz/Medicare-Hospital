@@ -1,0 +1,171 @@
+/* Shared colours and form controls. Values come from BookAppointment-Signup.css */
+:root {
+  --mc-bg: #EAF3F8;
+  --mc-surface: #FFFFFF;
+  --mc-navy: #123B5D;
+  --mc-navy-hover: #1B527C;
+  --mc-green: #16845B;
+  --mc-text-soft: #304D62;
+  --mc-muted: #788895;
+  --mc-muted-light: #9BAAB5;
+  --mc-border: #D8E2E9;
+  --mc-border-soft: #EAF0F4;
+  --mc-field: #FAFCFD;
+  --mc-hover: #F1F6F9;
+  --mc-tint: #E4EEF5;
+  --mc-green-tint: #E6F4EE;
+  --mc-danger: #B3261E;
+  --mc-danger-tint: #FDECEA;
+  --mc-shadow: 0 8px 35px rgba(18, 59, 93, 0.08);
+}
+
+.mc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.mc-field label {
+  color: var(--mc-text-soft);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.mc-field input,
+.mc-field select,
+.mc-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--mc-border);
+  border-radius: 7px;
+  outline: none;
+  background: var(--mc-field);
+  color: var(--mc-navy);
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mc-field input:focus,
+.mc-field select:focus,
+.mc-field textarea:focus {
+  border-color: var(--mc-green);
+  box-shadow: 0 0 0 3px rgba(22, 132, 91, 0.10);
+  background: #FFFFFF;
+}
+
+.mc-field input[type="date"] {
+  color-scheme: light;
+}
+
+.mc-field textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.mc-hint {
+  color: var(--mc-muted);
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Buttons */
+
+.mc-btn {
+  padding: 13px 25px;
+  border-radius: 7px;
+  border: 1px solid var(--mc-navy);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.mc-btn:focus-visible,
+.mc-tab:focus-visible,
+.mc-slot:focus-visible,
+.mc-doctor:focus-visible {
+  outline: 3px solid rgba(22, 132, 91, 0.35);
+  outline-offset: 2px;
+}
+
+.mc-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.mc-btn-primary {
+  background: var(--mc-navy);
+  color: #FFFFFF;
+}
+
+.mc-btn-primary:hover:not(:disabled) {
+  background: var(--mc-navy-hover);
+}
+
+.mc-btn-success {
+  background: var(--mc-green);
+  border-color: var(--mc-green);
+  color: #FFFFFF;
+}
+
+.mc-btn-success:hover:not(:disabled) {
+  background: #126f4d;
+}
+
+.mc-btn-secondary {
+  background: #FFFFFF;
+  border-color: var(--mc-border);
+  color: var(--mc-navy);
+}
+
+.mc-btn-secondary:hover:not(:disabled) {
+  background: var(--mc-hover);
+}
+
+.mc-btn-danger {
+  background: #FFFFFF;
+  border-color: #E6B8B4;
+  color: var(--mc-danger);
+}
+
+.mc-btn-danger:hover:not(:disabled) {
+  background: var(--mc-danger-tint);
+}
+
+.mc-btn-block {
+  width: 100%;
+}
+
+.mc-btn-small {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+/* Messages */
+
+.mc-alert {
+  padding: 12px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 0 18px;
+}
+
+.mc-alert-error {
+  background: var(--mc-danger-tint);
+  color: var(--mc-danger);
+}
+
+.mc-alert-success {
+  background: var(--mc-green-tint);
+  color: #0F6B4A;
+}
+
+.mc-alert-info {
+  background: var(--mc-tint);
+  color: var(--mc-navy);
+}

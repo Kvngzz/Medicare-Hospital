@@ -1,0 +1,314 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.registration-page {
+  min-height: 100vh;
+  background: #EAF3F8;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: Arial, sans-serif;
+}
+
+.registration-container {
+  width: 100%;
+  max-width: 850px;
+  background: #FFFFFF;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 8px 35px rgba(18, 59, 93, 0.08);
+}
+
+.x-nav {
+    width: 100%;
+    color: red;
+    text-align: right;
+    font-size: 25px;
+
+}
+
+/* HEADER */
+
+.registration-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.hospital-icon {
+  overflow: hidden;
+  object-fit: cover;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+}
+
+.hospital-icon img{
+    width: 100%;
+    height: 100%;
+}
+.registration-header h2 {
+  color: #123B5D;
+  font-size: 27px;
+  margin: 15px 0 8px;
+}
+
+.registration-header p {
+  color: #788895;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* PROGRESS */
+
+.registration-progress {
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.progress-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #9BAAB5;
+  font-size: 12px;
+}
+
+.progress-step span {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #D5E0E7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  font-weight: 600;
+}
+
+.progress-step.active {
+  color: #123B5D;
+}
+
+.progress-step.active span {
+  background: #123B5D;
+  color: white;
+  border-color: #123B5D;
+}
+
+.progress-track {
+  height: 3px;
+  background: #E3EBF0;
+  position: absolute;
+  top: 15px;
+  left: 5%;
+  right: 5%;
+  z-index: 1;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16845B;
+  transition: width 0.3s ease;
+}
+
+/* SECTION */
+
+.form-section {
+  min-height: 300px;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h3 {
+  color: #123B5D;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.section-heading p {
+  color: #84939E;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* FORM GRID */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.form-group label,
+.full-width label {
+  color: #304D62;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.full-width textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #D8E2E9;
+  border-radius: 7px;
+  outline: none;
+  background: #FAFCFD;
+  color: #123B5D;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.full-width textarea:focus {
+  border-color: #16845B;
+  box-shadow: 0 0 0 3px rgba(22, 132, 91, 0.10);
+  background: #FFFFFF;
+}
+
+.form-group input:not(:placeholder-shown),
+.full-width textarea:not(:placeholder-shown) {
+  border-color: #16845B;
+}
+
+.form-group input[type="date"] {
+  color: #123B5D;
+  color-scheme: light;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.full-width textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+
+/* TERMS */
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #536B7D;
+  font-size: 13px;
+  margin-top: 25px;
+  line-height: 1.5;
+}
+
+.terms input {
+  accent-color: #16845B;
+  margin-top: 2px;
+}
+
+/* NAVIGATION */
+
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 1px solid #EAF0F4;
+}
+
+.previous-btn,
+.next-btn {
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.previous-btn {
+  background: white;
+  border: 1px solid #D8E2E9;
+  color: #123B5D;
+}
+
+.previous-btn:hover {
+  background: #F1F6F9;
+}
+
+.next-btn {
+  background: #123B5D;
+  border: 1px solid #123B5D;
+  color: white;
+  margin-left: auto;
+}
+
+.next-btn:hover {
+  background: #1B527C;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .registration-page {
+    padding: 20px 12px;
+  }
+
+  .registration-container {
+    padding: 25px 18px;
+  }
+
+  .registration-header h2 {
+    font-size: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .progress-step small {
+    font-size: 10px;
+  }
+
+  .progress-step span {
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+  }
+
+  .progress-track {
+    top: 13px;
+  }
+
+  .form-navigation {
+    margin-top: 30px;
+  }
+}

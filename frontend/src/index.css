@@ -1,0 +1,19 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style the entire page */
+html, body, #root {
+    width: 100%;
+    min-height: 100%;
+}
+
+/* Style the body */
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    color: #333;
+}

@@ -1,0 +1,122 @@
+
+.image-slider {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  
+  
+}
+
+/* The actual image */
+.image-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Each image */
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Previous and next buttons */
+.image-slider .prev-btn,
+.image-slider .next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background: #123B5D;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.overlay{
+  position: absolute;
+  top: 20%;
+  transform: translateX(10%);
+  padding: 30px;
+  color: #EAF3F8;
+  font-family: 'Roboto', sans-serif;
+  font-size: 25px;
+  line-height: 1.5;
+  word-spacing: 3px;
+}
+
+.overlay button {
+  padding: 15px;
+  border-radius: 20px;
+  color:#123B5D;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 30px;  
+}
+
+.book-btn{
+  background-color: transparent;
+  border: 2px solid #123B5D;
+  transition: 0.4s;
+}
+
+.book-btn:hover{
+  background-color: #EAF3F8;
+  border: 2px solid #123B5D;
+  
+}
+
+.abt-btn{
+  background-color: #EAF3F8;
+  border: 2px solid transparent;
+  transition: 0.4s ease;
+}
+
+.abt-btn:hover{
+  background-color: transparent;
+  border: 2px solid #123B5D;
+
+}
+
+.overlay span, p {color: rgb(58, 54, 54)}
+
+.prev-btn {
+  left: 15px;
+}
+
+.next-btn {
+  right: 15px;
+}
+
+/* Navigation dots */
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 3;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid white;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: white;
+}

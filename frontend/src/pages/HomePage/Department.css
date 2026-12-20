@@ -1,0 +1,61 @@
+.dept-container{
+    margin: auto;
+    margin-left: 8%;
+    margin-right: 8%;
+    margin-bottom: 30px;
+
+    }
+
+.dept-container h1{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: #123B5D;
+}
+
+.dept-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); 
+     gap: 20px;
+    width: 100%;
+}
+
+.dept-card{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0px 3px 20px rgba(18, 29, 93, 0.12);
+    height:150px;
+    
+}
+
+
+.dept-imgcard{
+    cursor: pointer;
+    transition: 0.2s ease;
+    width: 80px;
+    height: 50px;
+    overflow: hidden;
+}
+
+.dept-imgcard img{
+    width: 100%;
+    object-fit: contain;
+    height: 100%;
+}
+.dept-imgcard:hover{
+    transform: translateY(-10px);
+}
+
+.dept-textcard{
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.dept-textcard h3{
+    color: #123B5D;
+}
