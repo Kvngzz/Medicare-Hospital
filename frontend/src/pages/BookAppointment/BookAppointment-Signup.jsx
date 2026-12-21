@@ -70,7 +70,7 @@ export function BookAppointmentSignup() {
     }
 
     try {
-      const response = await fetch("http://localhost:5000/register-patient", {
+      const response = await fetch(`${API_URL}/register-patient`, {
         method: "POST",
 
         headers: {
