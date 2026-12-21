@@ -1,122 +1,308 @@
 
+/* MAIN IMAGE SLIDER */
+
 .image-slider {
-  width: 100%;
-  height: 500px;
-  position: relative;
-  overflow: hidden;
-  
-  
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
 }
 
-/* The actual image */
-.image-slider img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+
+/* BACKGROUND IMAGE */
+
+.image-slider > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
-/* Each image */
-.slide {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  transition: transform 0.6s ease-in-out;
+
+/* DARK OVERLAY FOR TEXT VISIBILITY */
+
+.image-slider::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.05)
+    );
+    pointer-events: none;
 }
 
-/* Previous and next buttons */
+
+/* TEXT OVERLAY */
+
+.overlay {
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    width: 65%;
+    max-width: 750px;
+    padding: 20px;
+    color: #EAF3F8;
+    font-family: 'Roboto', sans-serif;
+    font-size: 22px;
+    line-height: 1.5;
+    word-spacing: 3px;
+    z-index: 1;
+}
+
+
+/* MAIN HEADING */
+
+.overlay h1 {
+    font-size: 45px;
+    margin: 0 0 15px;
+    line-height: 1.2;
+    color: #EAF3F8;
+}
+
+
+/* PARAGRAPHS */
+
+.overlay p {
+    color: #EAF3F8;
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+
+/* BUTTON CONTAINER */
+
+.slider-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+
+/* GENERAL BUTTON STYLING */
+
+.slider-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+
+/* BOOK APPOINTMENT */
+
+.book-btn {
+    background-color: transparent;
+    border: 2px solid #123B5D;
+    color: #EAF3F8;
+}
+
+.book-btn:hover {
+    background-color: #EAF3F8;
+    color: #123B5D;
+    border: 2px solid #123B5D;
+}
+
+
+/* ABOUT US */
+
+.abt-btn {
+    background-color: #EAF3F8;
+    border: 2px solid transparent;
+    color: #123B5D;
+}
+
+.abt-btn:hover {
+    background-color: transparent;
+    border: 2px solid #123B5D;
+    color: #EAF3F8;
+}
+
+
+/* PREVIOUS AND NEXT BUTTONS */
+
 .image-slider .prev-btn,
 .image-slider .next-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 2;
-  background: #123B5D;
-  color: white;
-  border: none;
-  padding: 12px;
-  border-radius: 50%;
-  cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    background: #123B5D;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
 }
 
-.overlay{
-  position: absolute;
-  top: 20%;
-  transform: translateX(10%);
-  padding: 30px;
-  color: #EAF3F8;
-  font-family: 'Roboto', sans-serif;
-  font-size: 25px;
-  line-height: 1.5;
-  word-spacing: 3px;
+.image-slider .prev-btn:hover,
+.image-slider .next-btn:hover {
+    background: #367da8;
 }
-
-.overlay button {
-  padding: 15px;
-  border-radius: 20px;
-  color:#123B5D;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  margin-right: 30px;  
-}
-
-.book-btn{
-  background-color: transparent;
-  border: 2px solid #123B5D;
-  transition: 0.4s;
-}
-
-.book-btn:hover{
-  background-color: #EAF3F8;
-  border: 2px solid #123B5D;
-  
-}
-
-.abt-btn{
-  background-color: #EAF3F8;
-  border: 2px solid transparent;
-  transition: 0.4s ease;
-}
-
-.abt-btn:hover{
-  background-color: transparent;
-  border: 2px solid #123B5D;
-
-}
-
-.overlay span, p {color: rgb(58, 54, 54)}
 
 .prev-btn {
-  left: 15px;
+    left: 15px;
 }
 
 .next-btn {
-  right: 15px;
+    right: 15px;
 }
 
-/* Navigation dots */
+
+/* NAVIGATION DOTS */
+
 .slider-dots {
-  position: absolute;
-  bottom: 15px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 10px;
-  z-index: 3;
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 3;
 }
 
 .dot {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  border: 1px solid white;
-  background: transparent;
-  padding: 0;
-  cursor: pointer;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    border: 1px solid white;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
 }
 
 .dot.active {
-  background: white;
+    background: white;
+}
+
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    .image-slider {
+        height: 430px;
+    }
+
+    .overlay {
+        top: 18%;
+        left: 4%;
+        width: 75%;
+    }
+
+    .overlay h1 {
+        font-size: 36px;
+    }
+
+    .overlay p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .image-slider {
+        height: 400px;
+    }
+
+    .overlay {
+        top: 15%;
+        left: 0;
+        width: 100%;
+        padding: 20px 45px;
+        font-size: 15px;
+        line-height: 1.4;
+        word-spacing: 1px;
+    }
+
+    .overlay h1 {
+        font-size: clamp(25px, 7vw, 32px);
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
+
+    .overlay p {
+        font-size: clamp(13px, 3.8vw, 16px);
+        line-height: 1.5;
+        margin: 10px 0;
+    }
+
+    .slider-buttons {
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .slider-buttons a {
+        padding: 12px 14px;
+        font-size: 13px;
+        border-radius: 15px;
+    }
+
+    .image-slider .prev-btn,
+    .image-slider .next-btn {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .prev-btn {
+        left: 5px;
+    }
+
+    .next-btn {
+        right: 5px;
+    }
+
+    .slider-dots {
+        bottom: 12px;
+    }
+
+}
+
+
+/* =================================
+   VERY SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 380px) {
+
+    .image-slider {
+        height: 350px;
+    }
+
+    .overlay {
+        top: 12%;
+        padding: 15px 35px;
+    }
+
+    .overlay h1 {
+        font-size: 25px;
+    }
+
+    .overlay p {
+        font-size: 13px;
+    }
+
+    .slider-buttons a {
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+
 }

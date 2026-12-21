@@ -30,6 +30,8 @@ export function BookAppointment() {
 
   return (
     <AuthCard title="Welcome back to MediCare" subtitle="Sign in to view your records and book appointments.">
+       <title>Login</title>
+   
       <form className="mc-auth-form" onSubmit={handleSubmit}>
         {error && <p className="mc-alert mc-alert-error" role="alert">{error}</p>}
 

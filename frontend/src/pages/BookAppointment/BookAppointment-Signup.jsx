@@ -101,7 +101,7 @@ export function BookAppointmentSignup() {
 
   return (
     <div className="registration-page">
-
+      <title>Signup</title>
       <div className="registration-container">
 
         <div className="registration-header">

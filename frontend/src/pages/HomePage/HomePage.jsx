@@ -12,7 +12,7 @@ export function Homepage() {
   return (
     <>
         <div>
-
+          <title>Home</title>
           <Navbar />
           <ImageSlider />
           <Department/>

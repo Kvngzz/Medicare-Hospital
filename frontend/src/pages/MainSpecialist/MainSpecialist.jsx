@@ -1,4 +1,5 @@
 import { Navbar } from '../../pages/HomePage/Navbar'
+import { Footer } from '../HomePage/Footer';
 import './MainSpecialist.css'
 
 
@@ -83,6 +84,7 @@ export function MainSpecialist() {
 
   return (
     <>
+    <title>Specialist</title>
     <Navbar/>
     <section className="doctors-section">
       
@@ -116,6 +118,7 @@ export function MainSpecialist() {
         ))}
       </div>
     </section>
+    <Footer/>
     </>
   );
 }

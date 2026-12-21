@@ -2,7 +2,9 @@ import './Department.css'
 export function Department(){
     return(
         <>
+             
             <div className="dept-container">
+               
                 <div><h1>DEPARTMENTS</h1></div>
                 <div className="dept-cards">
                     <div className="dept-card">
